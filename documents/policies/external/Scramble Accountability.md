@@ -1,6 +1,6 @@
 # WCA Scramble Accountability Policy
 
-### Version 2.1 {.version}
+### Version 2.2 {.version}
 
 ## Purpose
 
@@ -29,7 +29,7 @@ The purpose of this policy is to define standards on how official WCA scrambles 
         2. The Scrambling Area may be visually isolated with the use of tall barriers placed in front of it or small barriers placed on top of the table(s). Regardless of the type of visual barriers used, they must break line of sight.
 3. Competition Area
     1. A competition has at least one designated Competition Area, which will be in use throughout each group.
-    2. The organization team and the WCA Delegate should reduce the possibility of competitors watching other competitors in their group make an official attempt. This could be done by adding a visual barrier between the Solving Stations and the Competitor Waiting Area. If having a visual barrier is not possible, a recommended distance of 10 feet (3 meters) between the Competitor Waiting Area and the Solving Stations should be arranged. If neither of these options is possible, the Competitor Waiting Area should be arranged in such a way that any competitors in the Competitor Waiting Area are facing away from the Solving Stations. For all rounds except Head-to-Head rounds, if the competitors remain at their Solving Station between attempts, they should be supervised during the round to ensure they are not gaining information about the scrambles from other competitors' solves. Possible supervisors are WCA Delegates or trusted individuals appointed by the Delegate.
+    2. The WCA Delegate must ensure that competitors in a Competitor Waiting Area who are waiting for attempts cannot gain advantageous information from seeing the puzzles of the competitors at Solving Stations (see Regulation 7h2+1). The organization team should assist the WCA Delegate in implementing appropriate measures to meet this requirement. This could be done by adding a visual barrier between the Solving Stations and the Competitor Waiting Area. If having a visual barrier is not possible, a recommended distance of 10 feet (3 meters) between the Competitor Waiting Area and the Solving Stations should be arranged. If neither of these options is possible, the Competitor Waiting Area should be arranged in such a way that any competitors in the Competitor Waiting Area are facing away from the Solving Stations. Regardless of the measures implemented, the WCA Delegate must ensure that they are sufficient to meet the requirements of Regulation 7h2+1. For all rounds except Head-to-Head rounds, if the competitors remain at their Solving Station between attempts, they should be supervised during the round to ensure they are not gaining information about the scrambles from other competitors' solves. Possible supervisors are WCA Delegates or trusted individuals appointed by the Delegate.
         1. Solving Stations should not be arranged facing each other, unless a visual barrier is set up between them.
 4. Broadcasting of competitions
     1. When a competitor has been called for their group, they must not look at any broadcasting of their group.
@@ -88,7 +88,7 @@ Setup 1 is making use of a Competitor Waiting Area. The Scrambling Area is prope
 
 ![](images/latvian-open-2019.png){.bordered-image width=65%}
 
-Setup 2 is also making use of a Competitor Waiting Area. The Scrambling Area is properly visually isolated from both the Competitor Waiting Area and the Solving Stations. There is no visual barrier between the Competitor Waiting Area and the Solving Stations, which there should be. This setup is acceptable, but the distance between the Competitor Waiting Area and the Solving Stations should be considered by the organization team and the WCA Delegate to ensure adherence to point 3.2 of this policy.
+Setup 2 is also making use of a Competitor Waiting Area. The Scrambling Area is properly visually isolated from both the Competitor Waiting Area and the Solving Stations. There is no visual barrier between the Competitor Waiting Area and the Solving Stations. This setup may be acceptable, provided that the WCA Delegate ensures that competitors in the Competitor Waiting Area cannot gain advantageous information from seeing the puzzles of competitors at Solving Stations, in accordance with point 3.ii of this policy.
 
 ### Setup 3 (<span style="color: red">bad</span>) {.text-center}
 
